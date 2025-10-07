@@ -1,7 +1,5 @@
 # Installation – FHW_CarSim
 
-Diese Seite richtet Ihre Umgebung von „0 auf lauffähig“ ein. Sie ist für Einsteiger*innen gedacht – ohne Vorwissen.
-
 ---
 
 ## Systemvoraussetzungen
