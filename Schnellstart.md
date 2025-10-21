@@ -41,7 +41,7 @@ build_native.py
 
 Erwartete Ausgabe am Ende:
 ```
-Built: ...uild\_cffi\crazycar\carsim_native<…>.pyd
+Built: ...build\_cffi\crazycar\carsim_native.cp313-win_amd64.pyd
 ```
 
 > Wenn später „No module named `crazycar.carsim_native`“ erscheint: diesen Schritt erneut ausführen.
